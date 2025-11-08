@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PeerPoints</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>PeerPoints</h1></header>
+  <main>
+    <section class="leaderboard">
+      <h2>🏆 Leaderboard</h2>
+      <div class="board"></div>
+    </section>
+  </main>
+  <script src="javascript.js"></script> <!-- make sure this name matches your file -->
+<!-- Gold Coin & Weekly Report Section -->
+<section class="stats">
+  <h2>💰 Your Progress</h2>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <h3>Gold Coins</h3>
+      <p id="coinCount">0 🪙</p>
+    </div>
+    <div class="stat-card">
+      <h3>Tasks Completed</h3>
+      <p id="taskCount">0 ✅</p>
+    </div>
+    <div class="stat-card">
+      <h3>Weekly Growth</h3>
+      <div class="progress-bar">
+        <div id="growthBar"></div>
+      </div>
+      <p id="growthPercent">0%</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
